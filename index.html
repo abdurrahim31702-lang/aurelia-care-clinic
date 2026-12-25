@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aurelia Care Clinic — Modern Medicine, Human Touch</title>
+<meta name="description" content="Aurelia Care Clinic: premium primary care, cardiology, paediatrics, diagnostics and preventive health. Book an appointment online.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MedicalClinic","name":"Aurelia Care Clinic","medicalSpecialty":["PrimaryCare","Cardiology","Pediatric"],"telephone":"+91-90000-00000","address":{"@type":"PostalAddress","addressLocality":"Kolkata","addressCountry":"IN"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><a class="brand" href="#"><span class="mark">✚</span> Aurelia<span>Care</span></a>
+<nav aria-label="Primary"><a href="#services">Services</a><a href="#doctors">Doctors</a><a href="#stories">Stories</a><a href="#pricing">Plans</a><a href="#faq">FAQ</a></nav>
+<div class="nav-cta"><a class="phone" href="tel:+919000000000">☎ +91 90000 00000</a><a class="btn small" href="#book">Book visit</a><button id="menuBtn" aria-label="Open menu">☰</button></div></header>
+
+<main id="main">
+<section class="hero">
+<div class="hero-copy reveal"><p class="eyebrow">● Accepting new patients · Same-day slots</p>
+<h1>Modern medicine.<br><em>Human</em> touch.</h1>
+<p class="lead">Unhurried consultations, precise diagnostics and a care plan you actually understand — for you and everyone you love.</p>
+<div class="hero-actions"><a class="btn" href="#book">Book an appointment →</a><a class="btn ghost" href="#services">Explore care</a></div>
+<div class="trust"><div><strong data-count="18">0</strong><span>Years of care</span></div><div><strong data-count="52000">0</strong><span>Patients treated</span></div><div><strong>4.9★</strong><span>2,400+ reviews</span></div></div></div>
+<div class="hero-media reveal"><canvas id="dna3d" aria-label="Interactive 3D DNA helix — move pointer to rotate"></canvas><img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=1200&q=80" alt="Doctor smiling in a bright modern clinic">
+<div class="float card-a"><b>Next available</b><span>Today · 4:30 PM</span><a href="#book">Reserve →</a></div>
+<div class="float card-b"><b>✓ Reports in 6 hrs</b><span>Digital, explained by your doctor</span></div></div>
+</section>
+
+<section class="marquee" aria-label="Specialities"><span>Primary Care ✦ Cardiology ✦ Paediatrics ✦ Dermatology ✦ Diagnostics ✦ Preventive Health ✦ Physiotherapy ✦ Mental Wellness ✦</span></section>
+
+<section id="services" class="section"><p class="eyebrow">What we treat</p><h2>Care for every chapter<br>of life.</h2>
+<div class="grid services">
+<article class="service reveal"><span>🩺</span><h3>Primary Care</h3><p>Fever, infections, lifestyle conditions and long-term health management with one doctor who knows you.</p><a href="#book">Book →</a></article>
+<article class="service reveal"><span>❤️</span><h3>Cardiology</h3><p>ECG, echo, stress testing and preventive heart screening with clear, calm explanations.</p><a href="#book">Book →</a></article>
+<article class="service reveal"><span>🧒</span><h3>Paediatrics</h3><p>Vaccinations, growth tracking and gentle care that children — and parents — trust.</p><a href="#book">Book →</a></article>
+<article class="service reveal"><span>🔬</span><h3>Diagnostics</h3><p>In-house lab and imaging, digital reports in hours, reviewed personally by your physician.</p><a href="#book">Book →</a></article>
+<article class="service reveal"><span>🌿</span><h3>Preventive Health</h3><p>Annual screenings and personalised risk plans before small issues become big ones.</p><a href="#book">Book →</a></article>
+<article class="service reveal"><span>🧠</span><h3>Mental Wellness</h3><p>Confidential counselling and psychiatry support, integrated with your physical care.</p><a href="#book">Book →</a></article>
+</div></section>
+
+
+<section class="section protocol"><p class="eyebrow">The Aurelia Protocol</p><h2>Assess. Treat. Maintain.</h2>
+<div class="grid">
+<article class="service reveal"><span>01</span><h3>Assess</h3><p>30-minute consultation, records review, targeted diagnostics. You leave knowing exactly what we found — and what we didn't.</p><b>From ₹499 · 30 min</b></article>
+<article class="service reveal"><span>02</span><h3>Treat</h3><p>Evidence-based treatment with options, risks, alternatives and price explained before we begin. No surprises, ever.</p><b>Price confirmed upfront</b></article>
+<article class="service reveal"><span>03</span><h3>Maintain</h3><p>Follow-up, prevention plan and a doctor who messages you back. Health is a relationship, not a transaction.</p><b>Follow-up included</b></article>
+</div></section>
+<section class="section tint quiz"><p class="eyebrow">Start here · 20 seconds</p><h2>What brings you here?</h2>
+<div class="quiz-grid" role="group" aria-label="Reason for visit">
+<button data-q="A specific concern">A specific concern</button><button data-q="Preventive health check">Preventive health</button>
+<button data-q="Heart screening">Heart screening</button><button data-q="Child health">Child health</button>
+<button data-q="Not sure — I would like guidance">Not sure — guide me</button></div>
+<p id="quizMsg" role="status"></p></section>
+<section class="split"><div class="split-media reveal"><img src="https://images.unsplash.com/photo-1666214280557-f1b5022eb634?auto=format&fit=crop&w=1200&q=80" alt="Doctor consulting with a patient"></div>
+<div class="split-copy reveal"><p class="eyebrow">The Aurelia difference</p><h2>15 minutes is not<br>a consultation.</h2><p>We book longer appointments, listen first, and explain every option in plain language. No rushed rooms. No mystery prescriptions.</p>
+<ul class="checks"><li>30-minute first consultations</li><li>Transparent pricing before treatment</li><li>Digital records you can access anytime</li><li>Follow-up message from your doctor, free</li></ul>
+<a class="btn" href="#doctors">Meet your doctors</a></div></section>
+
+<section id="doctors" class="section"><p class="eyebrow">Our physicians</p><h2>Doctors you'd send<br>your family to.</h2>
+<div class="grid doctors">
+<article class="doctor reveal"><img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=700&q=80" alt="Dr Ananya Sen"><h3>Dr Ananya Sen</h3><p>Chief Physician · MBBS, MD</p><span>Primary & preventive care</span></article>
+<article class="doctor reveal"><img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=700&q=80" alt="Dr Rohan Mehta"><h3>Dr Rohan Mehta</h3><p>Cardiologist · DM Cardiology</p><span>Heart screening & care</span></article>
+<article class="doctor reveal"><img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=700&q=80" alt="Dr Priya Nair"><h3>Dr Priya Nair</h3><p>Paediatrician · MD Paediatrics</p><span>Children & vaccinations</span></article>
+</div></section>
+
+<section id="stories" class="section tint"><p class="eyebrow">Patient stories</p><h2>Trusted, in their words.</h2>
+<div class="grid"><blockquote class="quote reveal">“For the first time, a doctor explained my father's reports line by line. We left calm, with a plan.”<cite>— S. Banerjee, daughter & caregiver</cite></blockquote>
+<blockquote class="quote reveal">“Booked at 10, seen at 10:05, reports by evening. This is how healthcare should feel.”<cite>— Arjun K., patient since 2021</cite></blockquote>
+<blockquote class="quote reveal">“My daughter asks for Dr Priya by name. Gentle, patient, never rushed.”<cite>— M. Das, mother of two</cite></blockquote></div></section>
+
+<section id="pricing" class="section"><p class="eyebrow">Health plans</p><h2>Honest pricing,<br>no surprises.</h2>
+<div class="grid plans">
+<article class="plan reveal"><h3>Essential</h3><p class="price">₹499<span>/visit</span></p><ul><li>Doctor consultation</li><li>Digital prescription</li><li>Free follow-up message</li></ul><a class="btn ghost" href="#book">Choose Essential</a></article>
+<article class="plan featured reveal"><p class="tag">Most chosen</p><h3>Family Care</h3><p class="price">₹1,499<span>/month</span></p><ul><li>Unlimited consultations (family of 4)</li><li>Annual health screening</li><li>Priority same-day slots</li><li>Lab discounts up to 30%</li></ul><a class="btn" href="#book">Choose Family</a></article>
+<article class="plan reveal"><h3>Executive</h3><p class="price">₹2,999<span>/month</span></p><ul><li>Everything in Family</li><li>Cardiac screening yearly</li><li>Dedicated care coordinator</li></ul><a class="btn ghost" href="#book">Choose Executive</a></article>
+</div></section>
+
+<section id="book" class="booking"><div class="reveal"><p class="eyebrow light">Book a visit</p><h2>Feel better,<br>starting today.</h2><p>Choose a speciality and time. We confirm within 15 minutes during clinic hours (8 AM – 9 PM).</p><p class="emergency">🚨 Emergency? Call <a href="tel:+919000000000">+91 90000 00000</a> — 24×7.</p></div>
+<form id="bookForm" class="reveal" novalidate>
+<label>Full name<input required name="name" autocomplete="name" placeholder="Your name"></label>
+<label>Phone<input required name="phone" type="tel" pattern="[0-9+ -]{10,15}" autocomplete="tel" placeholder="+91 …"></label>
+<label>Speciality<select name="speciality"><option>Primary Care</option><option>Cardiology</option><option>Paediatrics</option><option>Diagnostics</option><option>Preventive Health</option><option>Mental Wellness</option></select></label>
+<div class="row"><label>Date<input required type="date" name="date"></label><label>Time<select name="time"><option>09:00 AM</option><option>11:30 AM</option><option>04:30 PM</option><option>06:00 PM</option><option>07:30 PM</option></select></label></div>
+<label>What brings you in?<textarea name="note" rows="3" placeholder="Briefly describe your concern (optional)"></textarea></label>
+<button class="btn full" type="submit">Request appointment →</button>
+<p id="formMsg" role="status" aria-live="polite"></p></form></section>
+
+<section id="faq" class="section"><p class="eyebrow">Questions</p><h2>Before you visit.</h2>
+<div class="faq">
+<details><summary>Do you accept walk-ins?</summary><p>Yes, but booked patients are seen first. Same-day slots usually remain until early evening.</p></details>
+<details><summary>Are teleconsultations available?</summary><p>Yes — video visits for follow-ups and non-emergency concerns, with digital prescriptions.</p></details>
+<details><summary>How fast are lab reports?</summary><p>Most routine reports arrive digitally within 6 hours, reviewed by your doctor.</p></details>
+<details><summary>Which insurance do you accept?</summary><p>We work with major insurers and provide cashless support where available; our desk confirms coverage before treatment.</p></details>
+</div></section>
+</main>
+
+<footer><div><a class="brand" href="#"><span class="mark">✚</span> Aurelia<span>Care</span></a><p>Modern medicine, human touch.<br>12 Park Street, Kolkata · 8 AM – 9 PM, every day</p></div>
+<div><h4>Care</h4><a href="#services">Services</a><a href="#doctors">Doctors</a><a href="#pricing">Health plans</a></div>
+<div><h4>Visit</h4><a href="#book">Book appointment</a><a href="#faq">FAQ</a><a href="tel:+919000000000">+91 90000 00000</a></div>
+<p class="fine">© 2026 Aurelia Care Clinic · Reg. No. WBMC/DEMO/2026 · Prices include consultation; investigations quoted before testing · Cancellation free up to 4 hours before · Demo website crafted by AIRO Studio · Not for medical emergencies — call your local emergency number.</p></footer>
+<a class="sticky-book" href="#book">Book visit →</a>
+
+<button id="aiFab" aria-label="Open clinic assistant">✦ Ask Aurelia AI</button>
+<section id="aiPanel" aria-label="Clinic assistant" hidden>
+<header><b>✦ Aurelia Assistant</b><span>Booking & information only · not medical advice · emergencies: call 112</span><button id="aiClose" aria-label="Close assistant">×</button></header>
+<div id="aiMsgs"><p class="bot">Namaste janu 🙏 I can help with services, doctors, pricing, timings — or book your visit. Try: “book cardiology tomorrow”.</p></div>
+<div class="chips"><button>Book appointment</button><button>Pricing</button><button>Doctors</button><button>Timings</button></div>
+<form id="aiForm"><input id="aiInput" placeholder="Ask anything…" autocomplete="off"><button>Send</button></form>
+</section>
+<script src="script.js"></script>
+</body></html>
